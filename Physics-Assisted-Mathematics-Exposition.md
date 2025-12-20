@@ -10,3 +10,9 @@ We understand gravity, possibly from the womb, but at least by six weeks of age.
 
 # What does gravity have to do with integers?
 
+Nothing, specifically.  But the fact that we understand gravity at such a visceral level gives us an opportunity to teach kids about negative numbers with much, much less impedence.
+
+Here's how you do it:
+
+Start off telling a story.  Let's call it "Quirky Quinn and the Amazing Spring-loaded Elevator."  Quirky Quinn built a house, and he didn't like the way everyone else built their houses.  He was quirky.  He dug partway down and 
+
